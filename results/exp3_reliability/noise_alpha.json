@@ -1,0 +1,128 @@
+{
+  "MiniGrid-Proj-Chain-Base-v0": {
+    "0.0": {
+      "alpha": 0.7,
+      "auc": 0.0714890595451736,
+      "at_grid_edge": false
+    },
+    "0.2": {
+      "alpha": 1.0,
+      "auc": 0.05822942425114915,
+      "at_grid_edge": true
+    },
+    "0.4": {
+      "alpha": 1.0,
+      "auc": 0.045459699775465934,
+      "at_grid_edge": true
+    },
+    "0.6": {
+      "alpha": 1.0,
+      "auc": 0.039054962928703384,
+      "at_grid_edge": true
+    },
+    "0.8": {
+      "alpha": 0.7,
+      "auc": 0.03668045075719103,
+      "at_grid_edge": false
+    },
+    "0.9": {
+      "alpha": 0.7,
+      "auc": 0.03374757761773875,
+      "at_grid_edge": false
+    },
+    "0.95": {
+      "alpha": 0.7,
+      "auc": 0.033233122599272684,
+      "at_grid_edge": false
+    },
+    "1.0": {
+      "alpha": 0.7,
+      "auc": 0.035009165341909246,
+      "at_grid_edge": false
+    }
+  },
+  "CliffWalking-v1": {
+    "0.0": {
+      "alpha": 0.03,
+      "auc": 4.215403108839546,
+      "at_grid_edge": false
+    },
+    "0.2": {
+      "alpha": 0.03,
+      "auc": 4.018620751456583,
+      "at_grid_edge": false
+    },
+    "0.4": {
+      "alpha": 0.03,
+      "auc": 3.8823908481713474,
+      "at_grid_edge": false
+    },
+    "0.6": {
+      "alpha": 0.03,
+      "auc": 3.848700671184808,
+      "at_grid_edge": false
+    },
+    "0.8": {
+      "alpha": 0.01,
+      "auc": 3.4520533926021955,
+      "at_grid_edge": false
+    },
+    "0.9": {
+      "alpha": 0.01,
+      "auc": 3.3524603502322847,
+      "at_grid_edge": false
+    },
+    "0.95": {
+      "alpha": 0.01,
+      "auc": 3.414883294470266,
+      "at_grid_edge": false
+    },
+    "1.0": {
+      "alpha": 0.003,
+      "auc": 3.633526405286324,
+      "at_grid_edge": true
+    }
+  },
+  "FrozenLake-v1": {
+    "0.0": {
+      "alpha": 0.1,
+      "auc": 0.04887369233059621,
+      "at_grid_edge": false
+    },
+    "0.2": {
+      "alpha": 0.03,
+      "auc": 0.04673448668757275,
+      "at_grid_edge": false
+    },
+    "0.4": {
+      "alpha": 0.03,
+      "auc": 0.04354768450681258,
+      "at_grid_edge": false
+    },
+    "0.6": {
+      "alpha": 0.03,
+      "auc": 0.04239249476963282,
+      "at_grid_edge": false
+    },
+    "0.8": {
+      "alpha": 0.01,
+      "auc": 0.0445022428403158,
+      "at_grid_edge": false
+    },
+    "0.9": {
+      "alpha": 0.01,
+      "auc": 0.044956352510431126,
+      "at_grid_edge": false
+    },
+    "0.95": {
+      "alpha": 0.003,
+      "auc": 0.05166035036375255,
+      "at_grid_edge": true
+    },
+    "1.0": {
+      "alpha": 0.003,
+      "auc": 0.059312562446828754,
+      "at_grid_edge": true
+    }
+  }
+}
